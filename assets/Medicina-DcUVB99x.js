@@ -1,0 +1,1 @@
+var e=`/Consultorio-areva/assets/Terapia%20Ocupacional%20(Ni%C3%B1os%20con%20TEA%20y%20TDAH)-BduOCt6p.png`,t=`/Consultorio-areva/assets/Medicina-DkjKHav1.png`;export{e as n,t};
